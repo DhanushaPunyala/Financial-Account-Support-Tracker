@@ -1,0 +1,13 @@
+com\example\support\Ticket.class
+com\example\support\TicketService.class
+com\example\support\SupportTrackerApplication.class
+com\example\support\DatabaseTicketController.class
+com\example\support\TicketController.class
+com\example\support\DatabaseTicketController$CreateTicketRequest.class
+com\example\support\TicketRepository.class
+com\example\support\DatabaseTicketController$UpdateTicketStatusRequest.class
+com\example\support\DatabaseTicketController$TicketStatusHistoryEntry.class
+com\example\support\TicketController$CreateTicketRequest.class
+com\example\support\Main.class
+com\example\support\TicketController$UpdateTicketStatusRequest.class
+com\example\support\TicketStatus.class
